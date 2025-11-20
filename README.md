@@ -1,1 +1,7 @@
+language: node_js
+node_js:
+  - "14"
+
+script:
+  - node index.js
 Test build
